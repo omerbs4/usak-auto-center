@@ -166,7 +166,7 @@
     zorla = false; const degisti = u !== son; son = u;
     if (u < BIT) {
       if (isin && u < 4) { const p = prova.shift(); if (p) { sahnele(p, t); zorla = true; } else isin = false; }
-      sahnele(u, t); if (uc && u > 6) uc.olcum(dt);
+      if (uc && u > 6) uc.olcum(dt); sahnele(u, t);      // ölçüm tuvali küçültüp silebilir: çizimden önce gelmeli, yoksa kare siyah kalır
     }
     if (!degisti && !(uc && u > 60 && u < BIT)) return;
     tl.time(u); yanlar(u); acilis.inert = u > 5;
