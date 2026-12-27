@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tezgah: Uşak Auto Center</title>
+<meta name="description" content="Uşak Auto Center tezgahındaki 12 ikinci el araç; marka, kasa, yakıt ve vitese göre süzün.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tezgah: Uşak Auto Center">
+<meta property="og:description" content="Uşak Auto Center tezgahındaki 12 ikinci el araç; marka, kasa, yakıt ve vitese göre süzün.">
+<meta property="og:image" content="https://omerbs4.github.io/usak-auto-center/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0c1119">
+<link rel="preload" href="assets/fonts/mona.woff2" as="font" type="font/woff2" crossorigin>
+<script>matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.add('hareketli')</script>
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/tur.css">
+</head>
+<body>
+<a class="atla" href="#top">İçeriğe geç</a>
+<header class="ust dolu">
+  <a class="ust__ad" href="index.html">Uşak Auto Center</a>
+  <a href="tezgah.html" aria-current="page">Tezgah</a>
+  <a class="yalniz-genis" href="index.html#ziyaret">Ziyaret</a>
+  <a href="https://wa.me/?text=Merhaba%2C%20U%C5%9Fak%20Auto%20Center%20tezgah%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp</a>
+</header>
+
+<main id="top" class="sayfa sol">
+  <div class="baslik"><h1>Tezgah</h1><p role="status" data-count>12 araç</p></div>
+  <form class="suzgec" aria-label="Tezgahı süz" onsubmit="return false">
+    <div><label for="f-marka">Marka</label><select id="f-marka" data-filter="marka"><option value="">Tümü</option><option value="BMW">BMW</option><option value="Ford">Ford</option><option value="Honda">Honda</option><option value="Hyundai">Hyundai</option><option value="Mercedes-Benz">Mercedes-Benz</option><option value="Opel">Opel</option><option value="Renault">Renault</option><option value="Toyota">Toyota</option><option value="Volkswagen">Volkswagen</option></select></div>
+    <div><label for="f-kasa">Kasa</label><select id="f-kasa" data-filter="kasa"><option value="">Tümü</option><option value="Hatchback">Hatchback</option><option value="Sedan">Sedan</option><option value="SUV">SUV</option></select></div>
+    <div><label for="f-yakit">Yakıt</label><select id="f-yakit" data-filter="yakit"><option value="">Tümü</option><option value="Benzin">Benzin</option><option value="Dizel">Dizel</option><option value="Hibrit">Hibrit</option><option value="LPG">LPG</option></select></div>
+    <div><label for="f-vites">Vites</label><select id="f-vites" data-filter="vites"><option value="">Tümü</option><option value="Manuel">Manuel</option><option value="Otomatik">Otomatik</option></select></div>
+    <div><label for="f-sira">Sırala</label><select id="f-sira" data-sort><option value="giris">Yeni gelen</option><option value="fiyat-artan">Fiyat, düşükten</option><option value="fiyat-azalan">Fiyat, yüksekten</option><option value="km">Kilometre, azdan</option><option value="yil">Model yılı, yeniden</option></select></div>
+  </form>
+  <div class="araclar" data-cars>
+        <a class="arac" href="ilan/opel-corsa.html" data-marka="Opel" data-kasa="Hatchback" data-yakit="" data-vites="Manuel" data-fiyat="" data-km="" data-yil="" data-giris="2026-12-26">
+          <div class="arac__foto" style="view-transition-name:a-opel-corsa"><img src="assets/img/photo-corsa-1-500.webp" srcset="assets/img/photo-corsa-1-500.webp 500w, assets/img/photo-corsa-1.webp 960w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="375" alt="Yeşil Opel Corsa, sağ önden" decoding="async" style="object-position:50% 50%"><span class="tur-rozet"><svg class="tur-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 18.5 7v7L12 17.5 5.5 14V7zM5.5 7 12 10.5 18.5 7M12 10.5v7"/><path d="M3 15.5c-3 3.5 3 5.5 9 5.5s12-2 9-5.5"/></svg>3D gez</span></div>
+          <div class="arac__yazi"><h3>Opel Corsa</h3><p class="arac__fiyat">Fiyat için sorun</p><p class="arac__bilgi">Manuel, Hatchback</p></div>
+        </a>
+        <a class="arac" href="ilan/2022-toyota-corolla-1-8-hybrid-dream.html" data-marka="Toyota" data-kasa="Sedan" data-yakit="Hibrit" data-vites="Otomatik" data-fiyat="1465000" data-km="48500" data-yil="2022" data-giris="2026-12-16">
+          <div class="arac__foto" style="view-transition-name:a-2022-toyota-corolla-1-8-hybrid-dream"><img src="assets/img/photo-f187819840-500.webp" srcset="assets/img/photo-f187819840-500.webp 500w, assets/img/photo-f187819840-960.webp 960w, assets/img/photo-f187819840.webp 1280w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="270" alt="Gri Toyota Corolla sedan, sol önden görünüm" decoding="async" style="object-position:50% 60%"></div>
+          <div class="arac__yazi"><h3>Toyota Corolla</h3><p class="arac__fiyat">1.465.000 TL</p><p class="arac__bilgi">2022, 48.500 km, Hibrit, Otomatik</p></div>
+        </a>
+        <a class="arac" href="ilan/2021-volkswagen-golf-1-5-etsi-style.html" data-marka="Volkswagen" data-kasa="Hatchback" data-yakit="Benzin" data-vites="Otomatik" data-fiyat="1790000" data-km="39000" data-yil="2021" data-giris="2026-12-15">
+          <div class="arac__foto" style="view-transition-name:a-2021-volkswagen-golf-1-5-etsi-style"><img src="assets/img/photo-f93888406-500.webp" srcset="assets/img/photo-f93888406-500.webp 500w, assets/img/photo-f93888406-960.webp 960w, assets/img/photo-f93888406.webp 1280w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="255" alt="Gümüş Volkswagen Golf hatchback, sol önden" decoding="async" style="object-position:50% 60%"></div>
+          <div class="arac__yazi"><h3>Volkswagen Golf</h3><p class="arac__fiyat">1.790.000 TL</p><p class="arac__bilgi">2021, 39.000 km, Benzin, Otomatik</p></div>
+        </a>
+        <a class="arac" href="ilan/2019-ford-focus-1-5-tdci-st-line.html" data-marka="Ford" data-kasa="Hatchback" data-yakit="Dizel" data-vites="Otomatik" data-fiyat="1095000" data-km="96000" data-yil="2019" data-giris="2026-12-14">
+          <div class="arac__foto" style="view-transition-name:a-2019-ford-focus-1-5-tdci-st-line"><img src="assets/img/photo-f72477939-500.webp" srcset="assets/img/photo-f72477939-500.webp 500w, assets/img/photo-f72477939-960.webp 960w, assets/img/photo-f72477939.webp 1280w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="251" alt="Kırmızı Ford Focus hatchback, sağ önden" decoding="async" style="object-position:50% 60%"></div>
+          <div class="arac__yazi"><h3>Ford Focus</h3><p class="arac__fiyat">1.095.000 TL</p><p class="arac__bilgi">2019, 96.000 km, Dizel, Otomatik</p></div>
+        </a>
+        <a class="arac" href="ilan/2018-honda-civic-1-6-elegance.html" data-marka="Honda" data-kasa="Sedan" data-yakit="LPG" data-vites="Otomatik" data-fiyat="985000" data-km="112000" data-yil="2018" data-giris="2026-12-12">
+          <div class="arac__foto" style="view-transition-name:a-2018-honda-civic-1-6-elegance"><img src="assets/img/photo-f74948348-500.webp" srcset="assets/img/photo-f74948348-500.webp 500w, assets/img/photo-f74948348-960.webp 960w, assets/img/photo-f74948348.webp 1280w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="252" alt="Beyaz Honda Civic sedan, sağ önden" loading="lazy" decoding="async" style="object-position:50% 62%"></div>
+          <div class="arac__yazi"><h3>Honda Civic</h3><p class="arac__fiyat">985.000 TL</p><p class="arac__bilgi">2018, 112.000 km, LPG, Otomatik</p></div>
+        </a>
+        <a class="arac" href="ilan/2017-mercedes-benz-c-200-d-avantgarde.html" data-marka="Mercedes-Benz" data-kasa="Sedan" data-yakit="Dizel" data-vites="Otomatik" data-fiyat="1650000" data-km="138000" data-yil="2017" data-giris="2026-12-11">
+          <div class="arac__foto" style="view-transition-name:a-2017-mercedes-benz-c-200-d-avantgarde"><img src="assets/img/photo-f171048653-500.webp" srcset="assets/img/photo-f171048653-500.webp 500w, assets/img/photo-f171048653-960.webp 960w, assets/img/photo-f171048653.webp 1280w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="252" alt="Antrasit Mercedes-Benz C serisi sedan, sol önden" loading="lazy" decoding="async" style="object-position:50% 60%"></div>
+          <div class="arac__yazi"><h3>Mercedes-Benz C 200 d</h3><p class="arac__fiyat">1.650.000 TL</p><p class="arac__bilgi">2017, 138.000 km, Dizel, Otomatik</p></div>
+        </a>
+        <a class="arac" href="ilan/2016-bmw-320i-ed-luxury-line.html" data-marka="BMW" data-kasa="Sedan" data-yakit="Benzin" data-vites="Otomatik" data-fiyat="1420000" data-km="124000" data-yil="2016" data-giris="2026-12-10">
+          <div class="arac__foto" style="view-transition-name:a-2016-bmw-320i-ed-luxury-line"><img src="assets/img/photo-f169614702-500.webp" srcset="assets/img/photo-f169614702-500.webp 500w, assets/img/photo-f169614702-960.webp 960w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="375" alt="Gümüş BMW 3 serisi sedan, sağ önden" loading="lazy" decoding="async" style="object-position:50% 62%"></div>
+          <div class="arac__yazi"><h3>BMW 320i ED</h3><p class="arac__fiyat">1.420.000 TL</p><p class="arac__bilgi">2016, 124.000 km, Benzin, Otomatik</p></div>
+        </a>
+        <a class="arac" href="ilan/2017-renault-megane-1-5-dci-touch-edc.html" data-marka="Renault" data-kasa="Hatchback" data-yakit="Dizel" data-vites="Otomatik" data-fiyat="845000" data-km="104000" data-yil="2017" data-giris="2026-12-09">
+          <div class="arac__foto" style="view-transition-name:a-2017-renault-megane-1-5-dci-touch-edc"><img src="assets/img/photo-f67350798-500.webp" srcset="assets/img/photo-f67350798-500.webp 500w, assets/img/photo-f67350798-960.webp 960w, assets/img/photo-f67350798.webp 1280w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="246" alt="Gümüş Renault Megane hatchback, sağ önden" loading="lazy" decoding="async" style="object-position:50% 62%"></div>
+          <div class="arac__yazi"><h3>Renault Megane</h3><p class="arac__fiyat">845.000 TL</p><p class="arac__bilgi">2017, 104.000 km, Dizel, Otomatik</p></div>
+        </a>
+        <a class="arac" href="ilan/2017-opel-astra-1-6-cdti-dynamic.html" data-marka="Opel" data-kasa="Hatchback" data-yakit="Dizel" data-vites="Manuel" data-fiyat="765000" data-km="121000" data-yil="2017" data-giris="2026-12-08">
+          <div class="arac__foto" style="view-transition-name:a-2017-opel-astra-1-6-cdti-dynamic"><img src="assets/img/photo-f54420593-500.webp" srcset="assets/img/photo-f54420593-500.webp 500w, assets/img/photo-f54420593-960.webp 960w, assets/img/photo-f54420593.webp 1280w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="242" alt="Beyaz Opel Astra hatchback, sol önden" loading="lazy" decoding="async" style="object-position:50% 62%"></div>
+          <div class="arac__yazi"><h3>Opel Astra</h3><p class="arac__fiyat">765.000 TL</p><p class="arac__bilgi">2017, 121.000 km, Dizel, Manuel</p></div>
+        </a>
+        <a class="arac" href="ilan/2021-hyundai-i20-1-4-mpi-style.html" data-marka="Hyundai" data-kasa="Hatchback" data-yakit="Benzin" data-vites="Otomatik" data-fiyat="890000" data-km="52000" data-yil="2021" data-giris="2026-12-06">
+          <div class="arac__foto" style="view-transition-name:a-2021-hyundai-i20-1-4-mpi-style"><img src="assets/img/photo-f100557689-500.webp" srcset="assets/img/photo-f100557689-500.webp 500w, assets/img/photo-f100557689-960.webp 960w, assets/img/photo-f100557689.webp 1280w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="202" alt="Beyaz Hyundai i20 hatchback, yandan" loading="lazy" decoding="async" style="object-position:50% 60%"></div>
+          <div class="arac__yazi"><h3>Hyundai i20</h3><p class="arac__fiyat">890.000 TL</p><p class="arac__bilgi">2021, 52.000 km, Benzin, Otomatik</p></div>
+        </a>
+        <a class="arac" href="ilan/2022-hyundai-tucson-1-6-t-gdi-elite-plus.html" data-marka="Hyundai" data-kasa="SUV" data-yakit="Benzin" data-vites="Otomatik" data-fiyat="2150000" data-km="41000" data-yil="2022" data-giris="2026-12-05">
+          <div class="arac__foto" style="view-transition-name:a-2022-hyundai-tucson-1-6-t-gdi-elite-plus"><img src="assets/img/photo-f105991485-500.webp" srcset="assets/img/photo-f105991485-500.webp 500w, assets/img/photo-f105991485-960.webp 960w, assets/img/photo-f105991485.webp 1280w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="322" alt="Antrasit Hyundai Tucson SUV, sol arkadan" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
+          <div class="arac__yazi"><h3>Hyundai Tucson</h3><p class="arac__fiyat">2.150.000 TL</p><p class="arac__bilgi">2022, 41.000 km, Benzin, Otomatik</p></div>
+        </a>
+        <a class="arac" href="ilan/2020-toyota-corolla-hatchback-1-8-hybrid-flame.html" data-marka="Toyota" data-kasa="Hatchback" data-yakit="Hibrit" data-vites="Otomatik" data-fiyat="1290000" data-km="63000" data-yil="2020" data-giris="2026-12-03">
+          <div class="arac__foto" style="view-transition-name:a-2020-toyota-corolla-hatchback-1-8-hybrid-flame"><img src="assets/img/photo-f95939732-500.webp" srcset="assets/img/photo-f95939732-500.webp 500w, assets/img/photo-f95939732-960.webp 960w, assets/img/photo-f95939732.webp 1280w" sizes="(max-width: 559px) 100vw, (max-width: 1023px) 50vw, (max-width: 1399px) 33vw, 24vw" width="500" height="263" alt="Kırmızı Toyota Corolla hatchback, sağ önden" loading="lazy" decoding="async" style="object-position:50% 62%"></div>
+          <div class="arac__yazi"><h3>Toyota Corolla Hatchback</h3><p class="arac__fiyat">1.290.000 TL</p><p class="arac__bilgi">2020, 63.000 km, Hibrit, Otomatik</p></div>
+        </a>
+  </div>
+  <div class="bos" data-empty hidden>
+    <p>Bu seçimle tezgahta araç yok. Bir süzgeci kaldırın ya da aradığınız aracı WhatsApp'tan yazın; gelince haber verelim.</p>
+    <a class="dugme" href="https://wa.me/?text=Merhaba%2C%20tezgahta%20arad%C4%B1%C4%9F%C4%B1m%20arac%C4%B1%20bulamad%C4%B1m.%20Arad%C4%B1%C4%9F%C4%B1m%20ara%C3%A7%3A%20">Aradığınız aracı yazın</a>
+  </div>
+</main>
+
+<footer class="alt">
+  <span>&copy; 2026 Uşak Auto Center</span>
+  <a href="kvkk.html">KVKK</a>
+  <a href="credits.html">Fotoğraf ve harita künyesi</a>
+</footer>
+
+<script src="assets/lib/gsap.min.js" defer></script>
+<script src="assets/lib/ScrollTrigger.min.js" defer></script>
+<script src="assets/lib/lenis.min.js" defer></script>
+<script src="assets/js/hareket.js" defer></script>
+<script src="assets/js/tezgah.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+/* 3D gez: düğmeler ve tam ekran gezinti (assets/js/tur.js) */
+.tur-ac { position: absolute; left: var(--s-4); bottom: var(--s-4); z-index: 2; display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 22px 0 16px; border: 0;  background: var(--p-accent); color: var(--p-accent-ink); font: 500 17px/1 var(--font-text); cursor: pointer; transition: transform 200ms var(--ease), background-color 200ms var(--ease); }
+.tur-ac:hover { background: var(--kok-koyu); }
+.tur-ac:active { transform: scale(.98); }
+.tur-ac:focus-visible { outline: 2px solid var(--p-ink); outline-offset: 3px; }
+.tur-ikon { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+.tur-rozet { position: absolute; left: var(--s-2); bottom: var(--s-2); z-index: 1; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px 4px 7px;  background: var(--p-accent); color: var(--p-accent-ink); font: 500 14px/20px var(--font-text); }
+.tur-rozet .tur-ikon { width: 18px; height: 18px; }
+
+html.tur-acik { overflow: hidden; }
+.tur { --p-accent: #ff7458; --p-accent-ink: #12161b; }
+.tur { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #1b1c1e; color: #f1f0ea; font-family: var(--font-text); overflow: hidden; }
+.tur[open] { animation: tur-gel 260ms var(--ease); }
+.tur::backdrop { background: #1b1c1e; }
+@keyframes tur-gel { from { opacity: 0; } }
+.tur p { margin: 0; }
+.tur__kay { height: 100%; overflow-y: scroll; overscroll-behavior: none; scrollbar-width: none; outline: none; }
+.tur__kay::-webkit-scrollbar { display: none; }
+.tur__sahne { position: sticky; top: 0; height: 100vh; height: 100dvh; overflow: hidden; contain: strict; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.tur__sahne.is-tut { cursor: grabbing; }
+.tur__cv { position: absolute; inset: 0; margin: auto; height: 100%; width: auto; aspect-ratio: 720 / 1292; opacity: 0; transition: opacity 400ms var(--ease); }
+.tur.is-hazir .tur__cv { opacity: 1; }
+.tur__golge { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(#0d0c0bb3, #0d0c0b00 18%), linear-gradient(0deg, #0d0c0be6, #0d0c0b00 38%); }
+
+.tur__ust { position: absolute; z-index: 1; inset: 0 0 auto; display: flex; align-items: center; justify-content: space-between; padding: calc(16px + env(safe-area-inset-top)) 24px 16px; }
+.tur__ad { font-size: 18px; font-weight: 500; }
+.tur__kapat { display: grid; place-items: center; width: 48px; height: 48px; margin-right: -8px; border: 0; border-radius: 50%; background: #f1f0ea1f; color: inherit; cursor: pointer; transition: background-color 200ms; }
+.tur__kapat:hover { background: #f1f0ea3d; }
+.tur__kapat svg { width: 18px; height: 18px; }
+.tur :is(button, a):focus-visible { outline: 2px solid var(--p-accent); outline-offset: 2px; }
+
+.tur__ipucu { position: absolute; left: 50%; bottom: 208px; display: flex; align-items: center; gap: 12px; padding: 10px 18px 10px 14px; border-radius: 99px; background: #0d0c0bcc; font-size: 16px; line-height: 24px; white-space: nowrap; transform: translateX(-50%); pointer-events: none; opacity: 0; transition: opacity 300ms; }
+.tur.is-hazir:not(.is-yurudu) .tur__ipucu { opacity: 1; }
+.tur__ipucu svg { width: 16px; height: 24px; }
+.tur.is-hazir:not(.is-yurudu) .tur__teker { animation: tur-teker 1.5s var(--ease) infinite; }
+@keyframes tur-teker { 0% { transform: none; opacity: 1; } 70%, 100% { transform: translateY(7px); opacity: 0; } }
+
+.tur__alt { position: absolute; inset: auto 0 0; display: flex; align-items: flex-end; gap: 28px; padding: 0 24px calc(28px + env(safe-area-inset-bottom)); transition: opacity 250ms; }
+.tur__harita { flex: none; width: 104px; height: 129px; overflow: visible; }
+.tur__harita .k { fill: #f1f0ea1a; stroke: #f1f0ea99; stroke-width: 1.5; }
+.tur__harita .c { fill: #f1f0ea40; }
+.tur__ben circle { fill: var(--p-accent); }
+.tur__ben .b { fill: var(--p-accent); opacity: .35; }
+.tur__yazi { min-width: 0; flex: 1; }
+.tur__durak { font-size: clamp(28px, 2.4vw, 40px); line-height: 1.15; letter-spacing: -.02em; }
+.tur__duraklar { display: flex; gap: 32px; margin-top: 12px; overflow-x: auto; scrollbar-width: none; position: relative; }
+.tur__duraklar::-webkit-scrollbar { display: none; }
+.tur__duraklar > div { display: flex; align-items: center; gap: 4px; flex: none; }
+.tur__bolum { margin-right: 6px; color: #f1f0eaa6; font-size: 15px; }
+.tur__duraklar button { height: 44px; padding: 0 12px; border: 0;  background: none; color: #f1f0eacc; font: 400 16px/1 var(--font-text); white-space: nowrap; cursor: pointer; transition: background-color 200ms, color 200ms; }
+.tur__duraklar button:hover { background: #f1f0ea1f; color: #f1f0ea; }
+.tur__duraklar button[aria-current] { background: #f1f0ea; color: #181715; font-weight: 500; }
+.tur__ilerle { position: absolute; inset: auto 0 0; height: 3px; background: #f1f0ea26; }
+.tur__ilerle i { display: block; height: 100%; background: var(--p-accent); transform: scaleX(0); transform-origin: left; }
+
+.tur__son { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 24px; padding: 24px; background: #0d0c0bbf; text-align: center; opacity: 0; pointer-events: none; transition: opacity 350ms var(--ease); }
+.tur__son p { max-width: 14em; font-size: clamp(28px, 3vw, 44px); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; }
+.tur__son div { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.tur.is-bitti .tur__son { opacity: 1; }
+.tur.is-bitti .tur__son :is(a, button) { pointer-events: auto; }
+.tur.is-bitti .tur__alt { opacity: 0; pointer-events: none; }
+.tur__dugme { display: inline-flex; align-items: center; height: 52px; padding: 0 24px; border: 1px solid #f1f0ea73;  background: none; color: #f1f0ea; font: 500 17px/1 var(--font-text); text-decoration: none; cursor: pointer; }
+.tur__dugme--ana { border-color: var(--p-accent); background: var(--p-accent); color: var(--p-accent-ink); }
+
+.tur__yukle { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; pointer-events: none; transition: opacity 300ms; }
+.tur.is-hazir .tur__yukle { opacity: 0; visibility: hidden; }
+.tur__yukle i { display: block; width: 180px; height: 3px; background: #f1f0ea26; }
+.tur__yukle b { display: block; height: 100%; background: var(--p-accent); transform: scaleX(0); transform-origin: left; transition: transform 200ms; }
+
+/* dikey telefon: görüntü ekranı doldurur */
+@media (max-aspect-ratio: 720/1292) { .tur__cv { width: 100%; object-fit: cover; aspect-ratio: auto; } }
+/* yer varsa bilgiler görüntünün üstüne değil yanına */
+@media (min-aspect-ratio: 13/10) and (min-width: 1000px) {
+  .tur__golge { display: none; }
+  .tur__alt { inset: 0 auto 0 0; width: calc((100vw - 100vh * .5576) / 2 - 24px); flex-direction: column; align-items: flex-start; justify-content: center; gap: 32px; padding: 72px 0 24px clamp(24px, 4vw, 72px); }
+  .tur__yazi { flex: none; }
+  .tur__harita { width: 150px; height: 186px; margin-left: -28px; }
+  .tur__duraklar { overflow: visible; flex-direction: column; gap: 16px; margin-top: 20px; }
+  .tur__duraklar > div { flex-wrap: wrap; margin-left: -12px; }
+  .tur__bolum { flex-basis: 100%; margin: 0 0 2px 12px; }
+  .tur__ipucu { bottom: 40px; }
+}
+@media (max-width: 639px) {
+  .tur-ac { left: var(--s-3); bottom: var(--s-3); height: 48px; padding: 0 18px 0 12px; font-size: 16px; }
+  .tur__ust { padding-inline: 16px; }
+  .tur__alt { gap: 16px; padding-inline: 16px 0; padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
+  .tur__harita { width: 68px; height: 84px; }
+  .tur__durak { font-size: 24px; }
+  .tur__duraklar { margin-top: 6px; gap: 20px; padding-right: 16px; }
+  .tur__ipucu { bottom: 150px; }
+}
+@media (max-height: 640px) and (min-aspect-ratio: 13/10) { .tur__harita { display: none; } .tur__alt { gap: 12px; padding-top: 56px; } }
+@media (prefers-reduced-motion: reduce) { .tur[open], .tur .tur__teker { animation: none !important; } }
